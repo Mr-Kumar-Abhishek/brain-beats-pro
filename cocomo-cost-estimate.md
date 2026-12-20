@@ -305,6 +305,46 @@ For the credit-covered period, the reported direct operating charge is $0. Futur
 5. **Automated TDD Quality Assurance:** Comprehensive 91-test suite across 15 phases ensuring 100% regression-free updates across synthesis logic, frequency schemas, and service worker assets.
 6. **Unified Multi-Cloud CI/CD Infrastructure:** Dual automated deployment pipelines for GitHub Pages and Netlify, fully resilient against cloud API rate-limiting and build timeouts.
 7. **Comprehensive Engineering Wiki & Knowledge Base:** Documented 7-part internal technical wiki detailing development workflows, DSP audio pipelines, UI/UX systems, static constant optimization, and QA standards.
+---
+
+## 8. COCOMO II.2000 Post-Architecture & AI-Tools Calibrated Report (USD & INR)
+
+- **Exchange Rate:** `85 INR = 1 USD` (loaded annual rate `$11,257.20/PM`, `152 hrs/PM`)
+- **Core Engineering Code (`223` files, excl. `_posts/`, `blog/`, `wiki/`, `reports/`, `json/`):** **105,053 SLOC (`105.053 KSLOC`)** *(Recommended Engineering View)*
+- **Full Tracked Codebase (`11,564` files, incl. Markdown KB & JSON schemas):** **2,286,037 SLOC (`2,286.037 KSLOC`)**
+
+### 8.1 Calibration Drivers
+
+| Calibration Tier | $\sum SF_j$ | $E_{\text{exp}}$ | $\mathrm{EAF}$ |
+| :--- | ---: | ---: | ---: |
+| **Nominal** | 18.97 | 1.0997 | `1.000000` |
+| **Classical Calibrated** | 11.56 | 1.0256 | `0.464095` |
+| **AI-Tools Calibrated** (`TOOL = Very High`) | 5.22 | 0.9622 | `0.205543` |
+
+### 8.2 COCOMO II.2000 Estimates — Core Engineering Code (`K = 105.053 KSLOC`)
+
+| Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| COCOMO II.2000 — Nominal | 105.053 | 491.24 | 74,667.9 | 26.32 | 18.66 | **$5,529,942** | **47,00,45,090** |
+| COCOMO II.2000 — Classical Calibrated | 105.053 | 161.48 | 24,544.5 | 17.14 | 9.42 | **$1,817,779** | **15,45,11,228** |
+| COCOMO II.2000 — AI-Tools Calibrated | 105.053 | 53.24 | 8,092.7 | 11.64 | 4.57 | **$599,349** | **5,09,44,646** |
+
+### 8.3 COCOMO II.2000 Estimates — Full Tracked Codebase (`K = 2,286.037 KSLOC`)
+
+| Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| COCOMO II.2000 — Nominal | 2,286.037 | 14,532.19 | 2,208,893.5 | 77.27 | 188.06 | **$163,591,814** | **13,90,53,04,193** |
+| COCOMO II.2000 — Classical Calibrated | 2,286.037 | 3,802.16 | 577,927.8 | 44.65 | 85.15 | **$42,801,638** | **3,63,81,39,221** |
+| COCOMO II.2000 — AI-Tools Calibrated | 2,286.037 | 1,031.24 | 156,748.5 | 27.53 | 37.45 | **$11,608,880** | **98,67,54,777** |
+
+### 8.4 AI Tools (Pro LLM) & 2-Laptop Depreciation Direct Spend (vs. Core Code `K = 105.053`)
+
+| Cost Scenario | LLM (USD / INR) | HW Depr. (USD / INR) | Total Direct (USD) | Total Direct (INR) | vs. Classical | vs. AI-Tools | Direct Savings |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1-Month Actual Sprint (Pro LLM + 2-Laptop Depr.) | $353 / 30,000 | $26 / 2,222 | **$379** | **32,222** | **4,794x** | **1,581x** | 99.9367% |
+| COCOMO II.2000 AI-Tools (11.64 mo, 2 laptops) | $353 / 30,000 | $304 / 25,872 | **$657** | **55,872** | **2,765x** | **912x** | 99.8903% |
+| COCOMO II.2000 Classical (17.14 mo, 2 laptops) | $353 / 30,000 | $448 / 38,087 | **$801** | **68,087** | **2,269x** | **748x** | 99.8663% |
+| Full 100% CapEx Upper Bound ($941 / 80,000 INR) | $353 / 30,000 | $941 / 80,000 | **$1,294** | **1,10,000** | **1,405x** | **463x** | 99.7841% |
 
 ---
 
