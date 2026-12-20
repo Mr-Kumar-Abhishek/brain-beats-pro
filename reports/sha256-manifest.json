@@ -156,9 +156,9 @@
       "sha256": "278f8189f2bdfeb3236ec4f8f68c332b2352ac1c7b4de9bafad47a628a2e6bee"
     },
     "cocomo.html": {
-      "bytes": 64692,
-      "md5": "af359a5cf61c2eff465692277bae9c21",
-      "sha256": "330d5aae2d95e8f9998f1e780b83594e30eb97db8a2cb57f08c6578618238a84"
+      "bytes": 71803,
+      "md5": "0b0748c5524803b3572f400acab3aa73",
+      "sha256": "6cb5a1ca3e03f01331bb86601f3298c85d130196a485e8d22da494aa00474180"
     },
     "css/bootstrap-grid.css": {
       "bytes": 72279,
@@ -1097,8 +1097,8 @@
     },
     "sw-generated.js": {
       "bytes": 24143,
-      "md5": "b4fe6726ce3c3671e7b4146bff46b9e5",
-      "sha256": "e2551dff4c1db3edbe4dfd4a36fed49785553d0eff252b711960cf060fc5055a"
+      "md5": "f46a1b9d303b60c4bdbca4322cea9321",
+      "sha256": "432e4661dc73b11ceeabb0bec400b5d4b245da5db563e628cdcc064ea42c8882"
     },
     "sw.js": {
       "bytes": 5541,
