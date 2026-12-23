@@ -351,3 +351,36 @@ For the credit-covered period, the reported direct operating charge is $0. Futur
 <div align="center">
 <sub>&copy; Brain Beats Pro. All calculations based on COCOMO 81 software economics and maintenance models.</sub>
 </div>
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **10** attributed AI session(s) and enriched via `gh` for `Mr-Kumar-Abhishek/brain-beats-pro`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`Mr-Kumar-Abhishek/brain-beats-pro`](https://github.com/Mr-Kumar-Abhishek/brain-beats-pro) (Public, `58,804 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **10** |
+| **Deduplicated Brain Data** | **1.35 MB** (`1,378.7 KB`) |
+| **Raw Brain On-Disk Footprint** | 2.29 MB (`2,344.8 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **52,456** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.00 KB/SLOC` (`0.2 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `0.02x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$1,855,604** (`15,77,26,374 INR`, `164.84 PM`) |
+| **Brain-Weighted Pro LLM Allocation (1.58% share)** | **$6** (`475 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 306.5 KB | 0.30 MB | 22.2% |
+| Steps, Tasks & Messages | 260.0 KB | 0.25 MB | 18.9% |
+| Scratch Scripts (`scratch/`) | 695.9 KB | 0.68 MB | 50.5% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 116.3 KB | 0.11 MB | 8.4% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
